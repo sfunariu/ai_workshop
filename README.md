@@ -99,11 +99,6 @@ For the engineers who want to write the code, not just watch it.
 - **Spaces** — https://huggingface.co/spaces `[start here]`
   Thousands of live, no-install demos. Good for trying a model in your browser.
 
-- **Note on leaderboards:** Hugging Face's **Open LLM Leaderboard was retired in March 2025**
-  (benchmarks were getting gamed and outgrown). For a current "which model is best" view,
-  use **LMArena / Chatbot Arena** — https://lmarena.ai — where models are ranked by
-  blind human head-to-head votes.
-
 ---
 
 ## Prompting — getting more out of the models
