@@ -1,22 +1,11 @@
 # AI workshop — resources to keep exploring
 
-Companion reading list for the AI workshop. A curated list of the best places to go
-deeper, whether you want to *see* how these systems work, read a clear explanation, or
-build one yourself. Tags mark who each item is aimed at, but most are worth a look
-regardless of background.
+A curated list of the best places to go deeper, whether you want to *see* how these
+systems work, read a clear explanation, or build one yourself. Tags mark who each item
+is aimed at, but most are worth a look regardless of background.
 
 `[start here]` accessible to everyone · `[intermediate]` some technical comfort helps ·
 `[for engineers]` code / math · `[reference]` look it up when you have a question
-
-**Contents**
-
-- [See it work — interactive visualizations](#see-it-work--interactive-visualizations)
-- [The clearest explainers — watch and read](#the-clearest-explainers--watch-and-read)
-- [Build one yourself — Andrej Karpathy's hands-on track](#build-one-yourself--andrej-karpathys-hands-on-track)
-- [Hugging Face — the open ecosystem](#hugging-face--the-open-ecosystem)
-- [Prompting — getting more out of the models](#prompting--getting-more-out-of-the-models)
-- [Going deeper — interpretability, agents, and the source material](#going-deeper--interpretability-agents-and-the-source-material)
-- [Try a base model yourself](#try-a-base-model-yourself)
 
 ---
 
@@ -122,15 +111,25 @@ For the engineers who want to write the code, not just watch it.
 - **Anthropic — Prompt engineering overview** — https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview `[start here]`
   Clear, practical, with a prompt library of worked examples.
 
-- **Prompt Engineering Guide (DAIR.ai)** — https://www.promptingguide.ai `[intermediate → reference]`
-  The most comprehensive open guide — techniques, papers, and patterns (few-shot,
-  chain-of-thought, ReAct, and more). Good to bookmark.
+- **Anthropic — Interactive Prompt Engineering Tutorial** — https://github.com/anthropics/prompt-eng-interactive-tutorial `[for engineers]`
+  A free, hands-on course in Jupyter notebooks (also mirrored to Google Sheets). Work
+  through prompt structure, roles, chain-of-thought, and XML tags with live examples.
 
-- **Learn Prompting** — https://learnprompting.org `[start here]`
-  A gentle, well-structured course that assumes no background.
+- **Google — "Prompt Engineering" whitepaper (Lee Boonstra)** — https://www.kaggle.com/whitepaper-prompt-engineering `[start here → reference]`
+  Free 68-page PDF and the best single document on the topic. Covers zero/one/few-shot,
+  system & role prompting, chain-of-thought, self-consistency, tree-of-thoughts, and ReAct,
+  plus how temperature / top-K / top-P actually affect output. Grows with you.
+
+- **Google — "Prompting Guide 101" for Workspace** — https://services.google.com/fh/files/misc/gemini_for_workspace_prompt_guide_october_2024_digital_final.pdf `[start here]`
+  Free PDF, aimed squarely at non-technical users — practical prompt patterns for everyday
+  work (email, docs, summaries). The right link for the management half of the room.
 
 - **OpenAI — Prompt engineering guide** — https://platform.openai.com/docs/guides/prompt-engineering `[reference]`
-  Vendor-specific but the principles transfer.
+  Free to read, no account needed. Vendor-specific but the principles transfer.
+
+> Note: **promptingguide.ai** and **learnprompting.org** now gate much of their material
+> behind signup/paid courses. If you liked the DAIR.ai guide, its full content is still
+> free and open-source on GitHub: https://github.com/dair-ai/Prompt-Engineering-Guide
 
 ---
 
@@ -152,7 +151,7 @@ For the engineers who want to write the code, not just watch it.
   Archived but a treasure trove of beautifully visual ML explainers.
 
 - **Ollama** — https://ollama.com `[for engineers]`
-  Run models locally, offline — the same approach as the demo. `ollama run llama3.1`
+  Run models locally, offline — the same approach as the CoolFlow demo. `ollama run llama3.1`
   and you have a model on your own machine.
 
 ---
