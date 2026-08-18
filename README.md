@@ -127,10 +127,6 @@ For the engineers who want to write the code, not just watch it.
 - **OpenAI — Prompt engineering guide** — https://platform.openai.com/docs/guides/prompt-engineering `[reference]`
   Free to read, no account needed. Vendor-specific but the principles transfer.
 
-> Note: **promptingguide.ai** and **learnprompting.org** now gate much of their material
-> behind signup/paid courses. If you liked the DAIR.ai guide, its full content is still
-> free and open-source on GitHub: https://github.com/dair-ai/Prompt-Engineering-Guide
-
 ---
 
 ## Going deeper — interpretability, agents, and the source material
