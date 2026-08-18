@@ -146,19 +146,3 @@ For the engineers who want to write the code, not just watch it.
   and you have a model on your own machine.
 
 ---
-
-## Try a base model yourself
-
-To feel the difference between a raw next-token predictor and a fine-tuned assistant —
-the "before and after" of the training-phases slide:
-
-- **GPT-2 in the browser** — https://huggingface.co/openai-community/gpt2 `[start here]`
-  Use the inference widget. A pure base model: it continues text, it doesn't answer you.
-
-- **Together AI Playground** — https://api.together.ai/playground `[intermediate]`
-  Run base and instruction-tuned models side by side (free tier, account needed).
-
----
-
-*Everything above is free unless noted. Links current as of the workshop date; a couple of
-the fast-moving ones (leaderboards, Karpathy's latest videos) are worth a quick re-check.*
